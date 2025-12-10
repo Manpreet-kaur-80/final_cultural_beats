@@ -1,0 +1,79 @@
+[
+  {
+    "id": "african_1",
+    "title": "African Groove",
+    "culture": "African",
+    "tags": ["african", "drums", "folk"],
+    "audioKey": "african"
+  },
+  {
+    "id": "folk_dance_1",
+    "title": "Folk Dance Beat",
+    "culture": "African",
+    "tags": ["folk", "dance"],
+    "audioKey": "folk_dance"
+  },
+  {
+    "id": "american_flute_1",
+    "title": "American Flute Melody",
+    "culture": "American",
+    "tags": ["flute", "melody"],
+    "audioKey": "american_flute"
+  },
+  {
+    "id": "american_heart_1",
+    "title": "American Heartbeat",
+    "culture": "American",
+    "tags": ["modern", "beat"],
+    "audioKey": "american_heart"
+  },
+  {
+    "id": "dubia_flute_1",
+    "title": "Arabic Flute Vibes",
+    "culture": "Arabic",
+    "tags": ["flute", "arabic"],
+    "audioKey": "dubia_flute"
+  },
+  {
+    "id": "nhac_jazz_1",
+    "title": "Chinese Nhac Jazz",
+    "culture": "Chinese",
+    "tags": ["jazz", "fusion"],
+    "audioKey": "nhac_jazz"
+  },
+  {
+    "id": "punjabi_dhol_1",
+    "title": "Punjabi Dhol Party",
+    "culture": "Punjabi / Indian Classical",
+    "tags": ["bhangra", "dhol", "punjabi"],
+    "audioKey": "punjabi_dhol"
+  },
+  {
+    "id": "sun_rise_1",
+    "title": "Sun Rise Raga",
+    "culture": "Indian Classical",
+    "tags": ["calm", "morning"],
+    "audioKey": "sun_rise"
+  },
+  {
+    "id": "tabla_rhythm_1",
+    "title": "Tabla Rhythm Flow",
+    "culture": "Indian Classical",
+    "tags": ["tabla", "rhythm"],
+    "audioKey": "tabla_rhythm"
+  },
+  {
+    "id": "jiggle_1",
+    "title": "Russian Jiggle",
+    "culture": "Russian",
+    "tags": ["dance", "fun"],
+    "audioKey": "jiggle"
+  },
+  {
+    "id": "russian_folk_1",
+    "title": "Russian Folk Song",
+    "culture": "Russian",
+    "tags": ["folk", "traditional"],
+    "audioKey": "russian_folk"
+  }
+]
